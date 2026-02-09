@@ -20,15 +20,18 @@ import frontone from "../../assets/images/frontone.jpg";
 import fronttwo from "../../assets/images/fronttwo.jpg";
 import frontthree from "../../assets/images/frontthree.jpg";
 
-
+import { useNavigate } from "react-router-dom";
 
 export default function CourseDetail() {
+  const navigate = useNavigate();
+  const ViewCourse = () => {
+    navigate("/CurriculumSection"); // Products page route
+  };
   return (
-    <section className="py-5 " style={{ backgroundColor: "#F7F7F8" }}>
-      <Container fluid="lg">
-
+    <Container fluid="lg">
+      <section className="py-5 " style={{ backgroundColor: "#F7F7F8" }}>
         {/* Card 1*/}
-       
+
         <Row className="align-items-start mb-4">
           <Col lg={9}>
             <h3 className="fw-bold mb-2">Web Design Fundamentals</h3>
@@ -40,7 +43,11 @@ export default function CourseDetail() {
           </Col>
 
           <Col lg={3} className="text-lg-end mt-3 mt-lg-0">
-            <Button variant="light" className="border rounded-3 px-4">
+            <Button
+              variant="light"
+              className="border rounded-3 px-4"
+              onClick={ViewCourse}
+            >
               View Course
             </Button>
           </Col>
@@ -124,13 +131,14 @@ export default function CourseDetail() {
           </Col>
 
           <Col lg={3} className="text-lg-end mt-3 mt-lg-0">
-            <Button variant="light" className="border rounded-3 px-4">
+            <Button variant="light" className="border rounded-3 px-4" onClick={ViewCourse}>
+              
               View Course
             </Button>
           </Col>
         </Row>
 
-        {/*  IMAGE GALLERY  */}
+        {/*  IMAGE  */}
         <Row className="g-3 mb-4">
           <Col lg={4}>
             <img
@@ -208,13 +216,13 @@ export default function CourseDetail() {
           </Col>
 
           <Col lg={3} className="text-lg-end mt-3 mt-lg-0">
-            <Button variant="light" className="border rounded-3 px-4">
+            <Button variant="light" className="border rounded-3 px-4" onClick={ViewCourse}    >
               View Course
             </Button>
           </Col>
         </Row>
 
-        {/* IMAGE GALLERY */}
+        {/* IMAGE */}
         <Row className="g-3 mb-4">
           <Col lg={4}>
             <img
@@ -292,13 +300,13 @@ export default function CourseDetail() {
           </Col>
 
           <Col lg={3} className="text-lg-end mt-3 mt-lg-0">
-            <Button variant="light" className="border rounded-3 px-4">
+            <Button variant="light" className="border rounded-3 px-4" onClick={ViewCourse}>
               View Course
             </Button>
           </Col>
         </Row>
 
-        {/*  IMAGE GALLERY  */}
+        {/*  IMAGE */}
         <Row className="g-3 mb-4">
           <Col lg={4}>
             <img
@@ -376,13 +384,13 @@ export default function CourseDetail() {
           </Col>
 
           <Col lg={3} className="text-lg-end mt-3 mt-lg-0">
-            <Button variant="light" className="border rounded-3 px-4">
+            <Button variant="light" className="border rounded-3 px-4" onClick={ViewCourse}>
               View Course
             </Button>
           </Col>
         </Row>
 
-        {/*  IMAGE GALLERY  */}
+        {/*  IMAGE */}
         <Row className="g-3 mb-4">
           <Col lg={4}>
             <img
@@ -446,7 +454,7 @@ export default function CourseDetail() {
             </Row>
           </Card.Body>
         </Card>
-      </Container>
-    </section>
+      </section>
+    </Container>
   );
 }

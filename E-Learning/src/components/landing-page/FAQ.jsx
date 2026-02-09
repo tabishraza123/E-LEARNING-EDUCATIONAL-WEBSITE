@@ -4,10 +4,10 @@ import "bootstrap/dist/css/bootstrap.min.css";
 
 export default function FAQSection() {
   return (
-    <section className="py-5" style={{ backgroundColor: "#fafafa" }}>
-      <Container fluid="lg">
+    <Container fluid="lg">
+      <section className="py-5" style={{ backgroundColor: "#F7F7F8" }}>
         <Row className="g-4 align-items-start">
-          {/* ===== LEFT CONTENT ===== */}
+          {/*  LEFT CONTENT  */}
           <Col lg={4}>
             <div className="bg-white rounded-4 p-4 h-100">
               <h3 className="fw-bold mb-3">
@@ -28,7 +28,7 @@ export default function FAQSection() {
             </div>
           </Col>
 
-          {/* ===== RIGHT ACCORDION ===== */}
+          {/*  RIGHT ACCORDION  */}
           <Col lg={8}>
             <Accordion defaultActiveKey="0" flush>
               {/* ITEM 1 */}
@@ -126,7 +126,7 @@ export default function FAQSection() {
             </Accordion>
           </Col>
         </Row>
-      </Container>
-    </section>
+      </section>
+    </Container>
   );
 }

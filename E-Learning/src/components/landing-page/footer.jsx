@@ -1,14 +1,24 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import { Envelope, Telephone, GeoAlt, Facebook, Twitter, Linkedin,} from "react-bootstrap-icons";
+import {
+  Envelope,
+  Telephone,
+  GeoAlt,
+  Facebook,
+  Twitter,
+  Linkedin,
+} from "react-bootstrap-icons";
 import "bootstrap/dist/css/bootstrap.min.css";
 import Logo from "../../assets/images/Logo.svg";
 
 export default function Footer() {
   return (
-    <footer className="bg-white pt-5 border-top" style={{ backgroundColor: "#F7F7F8" }}>
-      <Container fluid="lg">
-        {/* ===== TOP FOOTER ===== */}
+    <Container fluid="lg">
+      <footer
+        className="bg-white pt-5 border-top"
+        style={{ backgroundColor: "#F7F7F8" }}
+      >
+        {/*  HEADER   */}
         <Row className="gy-4">
           {/* LEFT: LOGO + CONTACT */}
           <Col lg={4}>
@@ -70,11 +80,11 @@ export default function Footer() {
           </Col>
         </Row>
 
-        {/* ===== BOTTOM FOOTER ===== */}
+        {/*  FOOTER  */}
         <div className="text-center text-muted small mt-5 pt-3 border-top">
           © 2023 Skillbridge. All rights reserved.
         </div>
-      </Container>
-    </footer>
+      </footer>
+    </Container>
   );
 }

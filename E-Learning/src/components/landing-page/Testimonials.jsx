@@ -27,8 +27,8 @@ export default function Testimonials() {
   ];
 
   return (
-    <section className="py-5" style={{ backgroundColor: "#F7F7F8" }}>
-      <Container fluid="lg">
+    <Container fluid="lg">
+      <section className="py-5" style={{ backgroundColor: "#F7F7F8" }}>
         {/* HEADER */}
         <div className="d-flex justify-content-between align-items-start mb-5">
           <div>
@@ -76,7 +76,7 @@ export default function Testimonials() {
             </Col>
           ))}
         </Row>
-      </Container>
-    </section>
+      </section>
+    </Container>
   );
 }

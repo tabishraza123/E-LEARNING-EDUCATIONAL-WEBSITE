@@ -3,8 +3,8 @@ import { Container, Row, Col } from "react-bootstrap";
 
 export default function CoursesBanner() {
   return (
-    <section className="py-5 "style={{ backgroundColor: "#F7F7F8" }}>
-      <Container fluid="lg">
+    <Container fluid="lg">
+      <section className="py-5 " style={{ backgroundColor: "#F7F7F8" }}>
         <Row className="align-items-center">
           {/* LEFT TITLE */}
           <Col lg={6}>
@@ -38,7 +38,7 @@ export default function CoursesBanner() {
             </p>
           </Col>
         </Row>
-      </Container>
-    </section>
+      </section>
+    </Container>
   );
 }

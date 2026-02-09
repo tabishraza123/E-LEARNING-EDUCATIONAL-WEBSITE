@@ -11,8 +11,10 @@ import {
 
 export default function ContactPage() {
   return (
-    <Container fluid className="bg-light py-5">
-      <Container>
+    // OUTER WRAPPER (no background)
+    <div className="py-5">
+      {/* INNER CONTAINER (background fixed here) */}
+      <Container className="bg-light rounded-4 p-4 p-md-5">
         {/* HEADER */}
         <Row className="mb-5">
           <Col md={6}>
@@ -106,6 +108,6 @@ export default function ContactPage() {
           </Col>
         </Row>
       </Container>
-    </Container>
+    </div>
   );
 }

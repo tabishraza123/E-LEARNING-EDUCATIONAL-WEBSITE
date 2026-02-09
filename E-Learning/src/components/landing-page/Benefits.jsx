@@ -38,9 +38,15 @@ export default function Benefits() {
   ];
 
   return (
-    <section className="py-5" style={{ backgroundColor: "#F7F7F8" }}>
-      <Container fluid="lg">
-        {/* ===== HEADER ===== */}
+    // OUTER SECTION (no background)
+    <section className="py-5">
+      {/* INNER CONTAINER (background fixed here) */}
+      <Container
+        fluid="lg"
+        className="rounded-4 p-4 p-md-5"
+        style={{ backgroundColor: "#F7F7F8" }}
+      >
+        {/* HEADER */}
         <div className="d-flex justify-content-between align-items-start mb-5">
           <div>
             <h2 className="fw-bold mb-2">Benefits</h2>
@@ -55,7 +61,7 @@ export default function Benefits() {
           </Button>
         </div>
 
-        {/* ===== CARDS GRID ===== */}
+        {/* CARDS GRID */}
         <Row className="g-4">
           {benefits.map((item, index) => (
             <Col lg={4} md={6} key={index}>
@@ -64,10 +70,7 @@ export default function Benefits() {
                   {/* Number */}
                   <div
                     className="fw-bold text-end mb-3"
-                    style={{
-                      fontSize: "48px",
-                      color: "#1a1a1a",
-                    }}
+                    style={{ fontSize: "48px", color: "#1a1a1a" }}
                   >
                     {item.no}
                   </div>
@@ -80,14 +83,14 @@ export default function Benefits() {
                     {item.desc}
                   </p>
 
+                  {/* Arrow Button */}
                   <div className="text-end">
-                    <Button variant="light" className="rounded-3 p-2 border size={15}">
-                      <ArrowUpRight style={{ color: "#FF9500" }} />{" "}
-                      
+                    <Button variant="light" className="rounded-3 p-2 border">
+                      <ArrowUpRight
+                        size={18}
+                        style={{ color: "#FF9500", strokeWidth: 2.5 }}
+                      />
                     </Button>
-
-                   
-
                   </div>
                 </Card.Body>
               </Card>

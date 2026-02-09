@@ -4,9 +4,9 @@ import "bootstrap/dist/css/bootstrap.min.css";
 
 export default function Pricing() {
   return (
-    <section className="py-5" style={{ backgroundColor: "#F7F7F8" }}>
-      <Container fluid="lg">
-        {/* ===== HEADER ===== */}
+    <Container fluid="lg">
+      <section className="py-5" style={{ backgroundColor: "#F7F7F8" }}>
+        {/*  HEADER  */}
         <div className="d-flex justify-content-between align-items-start mb-5">
           <div>
             <h2 className="fw-bold mb-2">Our Pricing</h2>
@@ -30,7 +30,7 @@ export default function Pricing() {
           </div>
         </div>
 
-        {/* ===== PLANS ===== */}
+        {/*  PLANS  */}
         <Row className="g-4 justify-content-center">
           {/* FREE PLAN */}
           <Col lg={5}>
@@ -106,7 +106,7 @@ export default function Pricing() {
             </Card>
           </Col>
         </Row>
-      </Container>
-    </section>
+      </section>
+    </Container>
   );
 }

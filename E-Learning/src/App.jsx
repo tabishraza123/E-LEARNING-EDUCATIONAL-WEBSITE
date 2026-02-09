@@ -15,6 +15,9 @@ import CourseDetail from "./components/Courses-Page/CourseDetail";
 import SignupPage from "./components/pages/signup-Page/SignupPage";
 import LoginPage from "./components/pages/Login-Page/LoginPage";
 import ContactPage from "./components/pages/Contact-page/ContactForm";
+import CurriculumSection from "./components/Courses-Details-Page/CurriculumSection";
+// import CoursesDetailBanner from "./components/Courses-Details-Page/CoursesDetailBanner";
+// import WorkspaceScene from "./components/Courses-Details-Page/WorkspaceScene";
 
 
 function Home() {
@@ -40,11 +43,13 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/courses" element={<CoursesPage />} />
         <Route path="/courses/:slug" element={<CourseDetail />} />
-        <Route path="/about" element={<h1>About Page</h1>} />
+        <Route path="/CurriculumSection" element={<CurriculumSection />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/signup" element={<SignupPage />} />
         <Route path="/login" element={<LoginPage />} />
         <Route path="/aboutPage" element={<aboutPage />} />
+        {/* <Route path="/CoursesDetailBanner" element={<CoursesDetailBanner />} />
+        <Route path="/WorkspaceScene" element={<WorkspaceScene />} /> */}
       </Routes>
 
       <Footer />

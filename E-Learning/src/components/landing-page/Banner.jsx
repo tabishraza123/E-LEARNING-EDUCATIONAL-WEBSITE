@@ -11,8 +11,14 @@ import bolt from "../../assets/images/bolt.svg";
 
 export default function CreativeBanner() {
   return (
-    <section className= "py-5" style={{ backgroundColor: "#F7F7F8" }}>
-      <Container fluid="lg" >
+    // OUTER SECTION (no background)
+    <section className="py-5">
+      {/* INNER CONTAINER (background fixed here) */}
+      <Container
+        fluid="lg"
+        className="rounded-4 py-5"
+        style={{ backgroundColor: "#F7F7F8" }}
+      >
         <Row className="align-items-center justify-content-center">
           {/* LEFT CONTENT */}
           <Col className="mb-5 mb-lg-0 text-center">
@@ -23,7 +29,7 @@ export default function CreativeBanner() {
                 style={{
                   width: 56,
                   height: 56,
-                  backgroundColor: "#F7F7F8",
+                  backgroundColor: "#FFF4E5",
                 }}
               >
                 <img src={bolt} alt="icon" style={{ width: 26, height: 26 }} />
@@ -64,8 +70,8 @@ export default function CreativeBanner() {
           </Col>
         </Row>
 
-        {/* ===== BRAND LOGOS ===== */}
-        <div className="bg-light py-4">
+        {/* BRAND LOGOS */}
+        <div className="bg-light py-4 mt-5 rounded-3">
           <div className="d-flex justify-content-center align-items-center flex-wrap gap-4">
             <img src={zapier} alt="Zapier" height="36" />
             <img src={Spotify} alt="Spotify" height="36" />

@@ -8,12 +8,11 @@ import graphicdesign from "../../assets/images/graphicdesign.jpg";
 import frontwebdev from "../../assets/images/frontwebdev.jpg";
 import advancedjava from "../../assets/images/advancedjava.jpg";
 
-
-export default function OurCourses() {
+export default function OurCourses() {  
   return (
-    <section className="py-5" style={{ backgroundColor: "#F7F7F8" }}>
-      <Container fluid="lg">
-        {/* ===== HEADER ===== */}
+    <Container fluid="lg">
+      <section className="py-5" style={{ backgroundColor: "#F7F7F8" }}>
+        {/*  HEADER  */}
         <div className="d-flex justify-content-between align-items-start mb-5">
           <div>
             <h2 className="fw-bold mb-2">Our Courses</h2>
@@ -258,7 +257,7 @@ export default function OurCourses() {
             </Card>
           </Col>
         </Row>
-      </Container>
-    </section>
+      </section>
+    </Container>
   );
 }
